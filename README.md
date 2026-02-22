@@ -19,15 +19,8 @@
 ### 👨‍💻 About Me
 
 - 🎓 Saat ini saya adalah mahasiswa semester 5 jurusan **Software Engineering**.
-- 🌱 Saya sedang mendalami **Kotlin, PHP dan Java**.
+- 🌱 Saya sedang mendalami **Kotlin, PHP, JS dan Python**.
 - 💡 Saya tertarik pada **Web Development & AI**.
 - 👯 Saya terbuka untuk kolaborasi dalam proyek **Open Source**.
 - ⚡ Fun fact: **Saya bisa coding 10 jam nonstop kalau ditemani kopi! ☕**
 
-
-### 📊 Github Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daffah27&show_icons=true&theme=dracula&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daffah27&layout=compact&theme=dracula&hide_border=true" />
-</div>
